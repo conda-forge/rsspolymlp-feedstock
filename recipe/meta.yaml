@@ -1,6 +1,6 @@
 {% set name = "rsspolymlp" %}
-{% set version = "0.4.8" %}
-{% set python_min = "3.10" %}
+{% set version = "0.5.0" %}
+{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: f58135b34fafebdaa073e32e05123f5579275f7cd9e7f156fbdb317fea721c11
+  sha256: 466c1b760b3c5d115c07a6754f40c62cd272ea413845341b4582bd56d1fa83d0
 
 build:
   noarch: python
